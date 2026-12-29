@@ -4,6 +4,31 @@
   
     
     <entry>
+      <title>开源的空战机动训练游戏-Aeron</title>
+      <link href="/2026/12/29/UE/%E5%BC%80%E6%BA%90%E7%9A%84%E7%A9%BA%E6%88%98%E6%9C%BA%E5%8A%A8%E8%AE%AD%E7%BB%83%E6%B8%B8%E6%88%8F-Aeron/"/>
+      <url>/2026/12/29/UE/%E5%BC%80%E6%BA%90%E7%9A%84%E7%A9%BA%E6%88%98%E6%9C%BA%E5%8A%A8%E8%AE%AD%E7%BB%83%E6%B8%B8%E6%88%8F-Aeron/</url>
+      
+        <content type="html"><![CDATA[<h3 id="项目简介"><a class="markdownIt-Anchor" href="#项目简介"></a> 项目简介</h3><p>Aeron是一款开源的空战机动训练游戏，适合学习飞行和C++开发。<br />它拥有抽象的画面、逼真的飞行动态、先进的人工智能和网络支持。<br />最多可达四支队伍的玩家可以进行空战对决，体验喷气式战争的激烈厮杀。<br />重点关注空战机动、人工智能和飞行动力学。Aeron 弱化了对密集图形、复杂航电、故事/战役和设定的关注。</p><h3 id="项目图片"><a class="markdownIt-Anchor" href="#项目图片"></a> 项目图片</h3><p><img src="title.jpg" alt="" /><br /><img src="1.jpg" alt="" /><br /><img src="2.jpg" alt="" /><br /><img src="3.jpg" alt="" /><br /><img src="4.jpg" alt="" /></p><h3 id="项目网址"><a class="markdownIt-Anchor" href="#项目网址"></a> 项目网址</h3><p>官网：<a href="https://aeron.sourceforge.net/">https://aeron.sourceforge.net/</a><br />源码地址：<a href="https://sourceforge.net/projects/aeron/">https://sourceforge.net/projects/aeron/</a></p><p>下载地址：<a href="Aeron.rar">Aeron.rar</a></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 技术 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> UE </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>达梦数据库安装部署</title>
       <link href="/2026/12/24/Other/%E8%BE%BE%E6%A2%A6%E6%95%B0%E6%8D%AE%E5%BA%93%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2/"/>
       <url>/2026/12/24/Other/%E8%BE%BE%E6%A2%A6%E6%95%B0%E6%8D%AE%E5%BA%93%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2/</url>
